@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Using the 'Classic Academia' theme as the primary design system */
+    --background: 31 33% 96%; /* Warm cream background */
+    --foreground: 345 25% 20%; /* Deep burgundy text */
+    --card: 31 33% 98%; /* Slightly lighter cream for cards */
+    --card-foreground: 345 25% 20%;
+    --primary: 345 45% 25%; /* Deep burgundy primary */
+    --primary-foreground: 31 33% 96%;
+    --secondary: 31 20% 90%; /* Muted cream */
+    --secondary-foreground: 345 25% 20%;
+    --destructive: 0 65% 50%;
+    --border: 31 20% 88%;
+    --input: 31 20% 88%;
+    --ring: 345 45% 25%;
+    --radius: 0.5rem;
+    --card-shadow: 0 4px 16px hsl(var(--academic-shadow) / 0.08);
+    --academic-shadow: 345 25% 15%;
+  }
+}
